@@ -77,7 +77,7 @@ const Auth = () => {
               Skin<span className="text-primary">Insight</span>
             </h1>
             <p className="mt-2 text-muted-foreground">
-              {isLogin ? "Welcome back, gorgeous" : "Begin your glow-up journey"}
+              {isLogin ? "Analyze. Understand. Glow" : "Begin your glow-up journey"}
             </p>
           </div>
 
