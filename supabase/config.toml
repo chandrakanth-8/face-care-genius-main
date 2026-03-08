@@ -1,0 +1,7 @@
+project_id = "ehbdqrwtcperpcgkzjvu"
+
+[functions.analyze-skin]
+verify_jwt = false
+
+[functions.generate-recommendations]
+verify_jwt = false
